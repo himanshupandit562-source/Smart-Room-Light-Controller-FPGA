@@ -97,28 +97,8 @@ when the room is dark and motion is detected.
         1       1       0        0        0        1    **1**
         1       1       1        0        0        0    **0**
 
-## Repository Structure
 
-``` text
-.
-├── README.md
-├── Breadboard Hardware/
-│   ├── Breadboard Hardware Setup.jpeg
-│   ├── output1.jpeg
-│   ├── output2.jpeg
-│   ├── output3.jpeg
-│   ├── output4.jpeg
-│   └── output5.jpeg
-├── Smart_Room_Light_Control_System_CSE_2596_Project_Report..pdf
-└── Verilog_File/
-    ├── Verilog_Code.ffpga
-    └── FPGA/
-        └── src/
-            └── main.v
-```
 
-*The structure above lists the main project files. Generated FPGA build
-files are not shown.*
 
 ## Verilog Source
 
